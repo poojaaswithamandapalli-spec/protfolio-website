@@ -1,0 +1,49 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f4f4f4;
+}
+
+header{
+  background:#007bff;
+  color:white;
+  text-align:center;
+  padding:40px;
+}
+
+section{
+  background:white;
+  margin:20px;
+  padding:20px;
+  border-radius:10px;
+}
+
+h2{
+  color:#007bff;
+}
+
+.project{
+  background:#eee;
+  padding:10px;
+  border-radius:5px;
+}
+
+input,
+textarea{
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+}
+
+button{
+  background:#007bff;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#0056b3;
+}
